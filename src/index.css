@@ -1,0 +1,9 @@
+/* Global styles - mostly reset */
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
